@@ -10,7 +10,6 @@ local ADMINS = {
     [123456789] = true,
     -- Add more: [987654321] = true,
 }
-
 local MAX_SPEED = 100
 local MAX_JUMP = 200
 local MAX_COINS = 1000000
@@ -226,5 +225,3 @@ for _, player in ipairs(Players:GetPlayers()) do
         runCommand(player, message)
     end)
 end
-
-print("👑 Simulator Admin System Loaded!")
